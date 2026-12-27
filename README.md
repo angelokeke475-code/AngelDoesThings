@@ -23,7 +23,7 @@ I decided to make some changes to the website. This includes a fresh new layout 
 ### Installing
 - No installation required
 ### Executing Program
-- Go to https://angelokeke475-code.github.io/AngelDoesStuff/
+- Go to [https://angelokeke475-code.github.io/AngelDoesThings/](https://angelokeke475-code.github.io/AngelDoesThings/)
 - Explore the page
 - Use the navigation bar to navigate through the pages and return to the home page
 - Enjoy :)
