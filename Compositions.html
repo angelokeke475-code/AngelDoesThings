@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compositions</title>
+</head>
+<style type="text/css">
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+   * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+    body{
+        min-height: 100vh;
+        background-color: #F4F3EE;
+        width: 100%;
+        background-image: url("../Images/background.jpg");
+        background-repeat:no-repeat;
+     }
+    .navbar {
+        background-color: transparent;
+        font-family: 'Montserrat'; 
+        overflow: hidden;
+        width: 100%;
+        height: 50px;
+        z-index: 1000;
+        border: 5px;
+        position: absolute;
+     }
+     
+     .navdiv{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 50px;
+        z-index: 1000;
+        h3,a{
+           align-items: flex-start;
+            text-decoration: none;
+            color: #F4F3EE;
+            font-size: 18px;
+            padding-left:5px;
+        }
+        li {
+        display: inline-block;
+        list-style-type: none;
+      }
+        li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            margin-right: 25px;
+        }
+     }
+     .Comp{
+        font-family:'Inter';
+        h1,a{
+            color:#F4F3EE;
+        text-decoration: none;
+        padding-top:150px;
+        padding-left:25px;
+     }
+    }
+</style>
+<body>
+<nav class="navbar">
+<div class="navdiv"> 
+    <h3><a href="index.html">Angel Does Things</a></h3>
+<ul>
+    <li><a href="About Me.html">About Me</a></li>
+    <li><a href="Photography.html">Photography</a></li>
+    <li><a href="Compositions.html">Compositions</a></li>
+    <li><a href="Engineering.html">My Projects</a></li>
+</ul>
+</div>
+</nav> 
+<div class="Comp">
+    <h1><a href="https://drive.google.com/drive/folders/1K9h6EahAz25rnNxeWvbAnywTwasf8Wzn?usp=sharing">View Compositions</a></h1>
+</div>
+</body>
+</html>
