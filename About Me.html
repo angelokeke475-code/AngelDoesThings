@@ -5,168 +5,219 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
  <style type="text/css">
-   @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
     body{
-        background-image: url("banner\ trial\ 3.svg");
-        background-repeat: repeat;
-        background-size: 100vw auto;
-        background-position: center-top;
-        background-attachment: fixed;
         min-height: 100vh;
-        background-color: #f3f2f1;
-        margin: 0;
+        background-color: #F4F3EE;
+        width: 100%;
+        background-image: url("../Images/background.jpg");
+        background-repeat:no-repeat;
      }
        a{
          text-decoration: none;
        }
-      .navbar {
-        background-color: #f3f2f1; font-family: Roboto; padding-right: 15px; padding-left: 15px;
+     .navbar {
+        background-color: transparent;
+        font-family: 'Montserrat'; 
         overflow: hidden;
-         border:3px solid #024193;
-      }
-      .navdiv {
+        width: 100%;
+        height: 50px;
+        z-index: 1000;
+        border: 5px;
+        position: absolute;
+     }
+     
+     .navdiv{
         display: flex;
         justify-content: space-between;
         align-items: center;
-      }
-      .logo a {
-        color: #024193;
-        text-decoration: none;
-        font-size: 20px;
-        font-weight: bold;
-      }
-      .navbar li {
+        height: 50px;
+        z-index: 1000;
+        h3,a{
+           align-items: flex-start;
+            text-decoration: none;
+            color: #F4F3EE;
+            font-size: 18px;
+            padding-left:5px;
+        }
+        li {
         display: inline-block;
         list-style-type: none;
       }
         li a {
-            color: #024193;
+            color: #ffffff;
             text-decoration: none;
-            font-size: 15px;
+            font-size: 18px;
             margin-right: 25px;
         }
-    .intro {
-        background-color: #f3f2f1;
-            width: 1240px;
-            height: 250px;
-            text-align: left;
-            transform: translate(0px, 20px);
-            border: 3px solid #024193;
-            font-family: Roboto;
-            h1{
-                font-size: 25px;
-                color: #024193;
-                margin-left: 25px;
-            }
-            h2{
-                font-size: 18x;
-                margin-left: 25px;
-                margin-right: 25px;
-            }
-            }
-             .intrests{
-        background-color: #f3f2f1;
-            width: 950px;
-            height: 200px;
-            text-align: left;
-            transform: translate(290px, 50px);
-            border: 3px solid #024193;
-            font-family: Roboto;
-            h1{
-                font-size: 25px;
-                color: #024193;
-                margin-left: 25px;
-            }
-            h2{
-                font-size: 18x;
-                margin-left: 25px;
-                margin-right: 25px;
-            }
-            li{
-                font-family: Roboto;
-                font-size: 18px;
-            }
-        }
-   .skills{
-        background-color: #f3f2f1;
-            width: 200px;
-            height: 900px;
-            text-align: left;
-            transform: translate(20px, -157px);
-            border: 3px solid #024193;
-            font-family: Roboto;
-            h3{
-                font-size: 25px;
-                color: #024193;
-                margin-left: 25px;
-            }
-            h4{
-                font-size: 20x;
-                margin-left: 25px;
-                margin-right: 25px;
-                color: #024193;
-            }
-            h5{
-                font-size: 18x;
-                margin-left: 25px;
-                margin-right: 25px;
-                color: #024193;
-            }
-            li{
-                font-family: Roboto;
-                font-size: 18px;
-            }
-        }
-    .certifications{
-        background-color: #f3f2f1;
-            width: 950px;
-            height: 425px;
-            text-align: left;
-            transform: translate(290px, -820px);
-            border: 3px solid #024193;
-            font-family: Roboto;
-            h3{
-                font-size: 25px;
-                color: #024193;
-                margin-left: 25px;
-            }
-            li{
-                font-family: Roboto;
-                font-size: 18px;
-            }
-        }
+     }
+     .intro{
+      
+        width: 100%;
+        height: 600px;
+        transform:translate(0px, -45px);
+     }
+     .intro-header{
+        font-family:'Inter';
+        font-size: 25px;
+        color:#F4F3EE;
+        padding-left: 50px;
+        padding-top: 125px;
+     }
+    .intro-body{
+        width: 100%;
+        height: 300px;
+        font-family:'Inter';
+  
         
+        p{
+            font-size: 25px;
+            padding-left: 10px;
+            color: #F4F3EE;
+            font-weight: 350;
+            padding-top:50px;
+            padding-left: 55px;
+            padding-right: 400px;
+        }
+    }
+
+    .interests{
+    width:100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding-right:45px;
+    color: #F4F3EE;
+   h3,ul{
+    width:380px;
+    text-align: left;
+   }
+
+    h3{
+        font-family:"Montserrat";
+        font-size:25px;
+
+    }
+    ul{
+        padding-left:20px;
+        padding-top:50px;
+        font-family:'Space Mono';
+        font-size:15px;
+        text-align: left;
+    }
+
+    }
+
         
+    .skills{
+        width: 100%;
+        height: 1200px;
+        color: #F4F3EE;
+        h3{
+            font-size: 25px;
+            font-family:'Montserrat';
+            padding-left: 15px;
+        }
+        h4{
+            font-size:20px;
+            font-family:'Inter';
+        }
+        h5{
+            font-size:15px;
+            font-family:'Inter';
+        } 
+        li{
+            font-size: 15px;
+            font-family:'Space Mono';
+        }
+    } 
+    .hardware-1{
+          padding-left: 45px;
+          padding-top: 50px;
+          color: #F4F3EE;
+           li{
+        margin-bottom:-4px;
+    }
+    }        
+   .hardware-2{
+    display:flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding-right:45px;
+    padding-top:150px;
+    color: #F4F3EE;
+    h5,li{
+    width:300px;
+    text-align: left; 
+    }
+       li{
+        margin-bottom:-4px;
+    }
+   } 
+   .software{
+       padding-left: 45px;
+       padding-top:150px;
+      li{
+        margin-bottom:-4px;
+    }
+   }
+   .certifications{
+    display:flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding-right:45px;
+    padding-top:150px;
+   h4,li{
+    width:380px;
+    text-align: left; 
+   }
+    h4{
+
+    }
+    li{
+        margin-bottom:-3px;
+    }
+   }    
 </style>
 </head>
 <body>
   <nav class="navbar">
-        <div class="navdiv">
-        <div class="logo"><a href="index.html">Angel Does Things</a></div>
-        <ul>
-            <li><a href="About Me.html">About Me</a></li>
-            <li><a href="Engineering.html">Engineering</a></li>
-            <li><a href="Music.html">Music</a></li>
-            <li><a href="Art.html">Art</a></li>
-        </ul>
-        </div>
-    </nav>
-
-<div class="intro">
-<h1>Hi! I'm Angel Okeke </h1>
-<h2>I'm currently a senior in high school. I have a passion for making things. Whether that be hardware, music compositions, or art like photography making things is what makes me happy (no pun intended)! I created this site to document past projects and place my new ones going forward. Check out my projects and stay weird!</h2>
-</div>
-<div class="intrests">
-<h1>My Interests</h3>
+<div class="navdiv"> 
+    <h3><a href="index.html">Angel Does Things</a></h3>
 <ul>
-    <li>Making Cool Things</li>
-    <li>Playing and Writing Music</li>
-    <li>Expressing Myself Through Different Mediums</li>
+    <li><a href="About Me.html">About Me</a></li>
+    <li><a href="Photography.html">Photography</a></li>
+    <li><a href="Compositions.html">Compositions</a></li>
+    <li><a href="Engineering.html">My Projects</a></li>
 </ul>
 </div>
+</nav> 
+<div class="intro">
+<div class="intro-header">
+<h1>Hi! I'm Angel Okeke </h1>
+</div>
+<div class="intro-body">
+<p>I'm currently a senior in high school. I have a passion for making things. Whether that be hardware, music compositions, or art like photography making things is what makes me happy (no pun intended)! I created this site to document past projects and place my new ones going forward. Check out my projects and stay weird!</p>
+</div>
+</div>
+<div class="interests">
+<h3>Interests</h3>
+    <ul>
+        <li>Making Cool Things</li>
+        <li>Playing and Writing Music</li>
+        <li>Expressing Myself Through Different Mediums</li>
+        <li>Learning How to Use New Machines</li>
+    </ul>
+</div>
 <div class="skills"> 
-<h3>My Skills</h3>
-
+<h3>Skills</h3>
+<div class="hardware-1">
 <h4>Hardware and Tools</h4>
 <h5>Iteea Tested In:</h5>
 <ul>
@@ -176,6 +227,8 @@
     <li>Drill Presses</li>
     <li>Miter Saws</li>
 </ul>
+</div>
+<div class="hardware-2">
 <h5>Proficient In Using:</h5>
 <ul>
     <li>Belt Sanders</li>
@@ -183,6 +236,8 @@
     <li>Hand Tools (chisels, hammers, screwdrivers, etc.)</li>
     <li>Soldering Irons</li>
 </ul>
+</div>
+<div class="software">
 <h4>Software and Programming</h4>
 <h5>Proficient In Using:</h5>
 <ul>
@@ -194,10 +249,12 @@
     <li>Google Workspace</li>
     <li>Arduino IDE</li>
     <li>Musescore</li>
+    <li>Kicad</li>
+    <li>Github</li>
 </ul>
 </div>
 <div class="certifications">
-<h3>My Certifications</h3>
+<h4>Certifications</h4>
 <ul>
     <li>Snap-on Starret Precision Measuring Instruments:</li>
     <ul>
@@ -207,6 +264,7 @@
         <li>Slide Caliper Measurement</li>
         <li>Tape and Rule Measurement</li>
     </ul>
+</div>
 </div>
 </body>
 </html>
